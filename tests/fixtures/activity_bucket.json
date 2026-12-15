@@ -1,0 +1,13 @@
+{
+  "event_id": "d0a10001-0000-4000-8000-000000000001",
+  "schema_version": 1,
+  "bucket_ms": 1767261600000,
+  "bucket_seconds": 10,
+  "scope": "focused_pad",
+  "counts": {
+    "key_KeyA": 3,
+    "key_Space": 2,
+    "key_Backspace": 1,
+    "click_primary": 2
+  }
+}
